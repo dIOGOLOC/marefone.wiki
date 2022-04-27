@@ -1,32 +1,59 @@
-Marefone Documentation (|release|)
+Marefone Documentation
 ===============================
 
-.. image:: logo/marefone_logo.png
-    :alt: ObsPy logo
-    :class: banner
+<p<p align="center">
+  <img src="logo/marefone_logo.png">
+</p>
 
-ObsPy is an open-source project dedicated to provide a **Python framework for
-processing seismological data**. It provides parsers for common file formats,
-clients to access data centers and seismological signal processing routines
-which allow the manipulation of seismological time series (see
-[Beyreuther2010]_, [Megies2011]_, [Krischer2015]_).
+This project is dedicated to provide a Python framework for analysing data from SeaGliders based on [ObsPy](https://github.com/obspy/obspy/wiki).
 
-The goal of the Marefone project is to facilitate **rapid SeaGlider data processing for seismology**.
+Version
+---------
+v0.01
 
-.. raw:: html
+Requirements
+------------
+The code is developped on Ubuntu with Python Python 3.7.
 
-    <div class="startpage">
+In addition to [Python 3.9](https://www.python.org/downloads/release/python-370/), you need
+to install the following packages:
+
+- [numpy](http://www.numpy.org/)
+- [matplotlib](http://matplotlib.org/)
+- [ObsPy](https://github.com/obspy/obspy/wiki)
+- [json](https://docs.python.org/3/library/json.html)
+- [os](https://docs.python.org/3/library/os.html)
+- [multiprocessing](https://docs.python.org/3/library/multiprocessing.html)
+
+*I suggest to use the [Anaconda Cloud](https://anaconda.org/) to install your packages.
 
 
-Getting Started
----------------
+Brief explanation about the main code:
+---------------------------------------
 
-.. hlist::
+**First of all, you must to get information of the dataset completude**
 
-    * `Tutorial <tutorial/index.html>`_
 
-      *Start here*
+How to update
+-------------
+The code is still experimental so you should regularly check for (and pull) updates.
 
-    * `Help! <https://github.com/dIOGOLOC/marefone'>`_
+ToDo list
+-------------
+- Create the main code.
 
-      *Report bugs, suggest features or submit patches*
+References
+----------
+
+- M. Beyreuther, R. Barsch, L. Krischer, T. Megies, Y. Behr and J. Wassermann (2010).
+ObsPy: A Python Toolbox for Seismology.
+*SRL*, **81(3)**, 530-533. DOI: 10.1785/gssrl.81.3.530
+
+
+- L. Krischer, T. Megies, R. Barsch, M. Beyreuther, T. Lecocq, C. Caudron, J. Wassermann (2015).
+ObsPy: a bridge for seismology into the scientific Python ecosystem.
+*Computational Science & Discovery*, **8(1)**, 014003. DOI: 10.1088/1749-4699/8/1/014003
+
+Inspiration
+----------
+The code logo is based in [Humpback whale tail](https://en.wikipedia.org/wiki/Humpback_whale). They are found in oceans and seas around the world and male humpback whales produce complex songs during the winter breeding season. These vocals range in frequency from 100 Hz to 4 Hz, with harmonics of at least 24 kHz, and can travel around 10 km (6.2 mi).
