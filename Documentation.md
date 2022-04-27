@@ -1,4 +1,3 @@
-Marefone Documentation
 ===============================
 
 <p align="left">
