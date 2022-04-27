@@ -1,5 +1,3 @@
-Requirements
-------------
 The code is developped on Ubuntu with Python Python 3.7.
 
 In addition to [Python 3.9](https://www.python.org/downloads/release/python-370/), you need
