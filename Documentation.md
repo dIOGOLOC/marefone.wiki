@@ -1,9 +1,4 @@
-<p align="center">
-<img src="https://github.com/dIOGOLOC/marefone/blob/main/logo/marefone_logo_small.png">
-</p>
-
-<p align="center"> This project is dedicated to provide a Python framework </p>
-<p align="center"> for analysing data from SeaGliders based on ObsPy. </p>
+This project will be implemented.
 
 
 
