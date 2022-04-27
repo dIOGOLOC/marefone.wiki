@@ -2,7 +2,7 @@ Marefone Documentation
 ===============================
 
 <p<p align="center">
-  <img src="logo/marefone_logo.png">
+<img src="logo/marefone_logo.png">
 </p>
 
 This project is dedicated to provide a Python framework for analysing data from SeaGliders based on [ObsPy](https://github.com/obspy/obspy/wiki).
